@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOS-LINK | Offline Emergency Communication</title>
+  <style>
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Segoe UI',sans-serif;
+      background:#f5faff;
+      color:#222;
+      line-height:1.6;
+    }
+    header{
+      background:linear-gradient(135deg,#0d6efd,#6ec1ff);
+      color:#fff;
+      padding:70px 20px;
+      text-align:center;
+    }
+    header h1{font-size:42px;margin:0}
+    header p{max-width:720px;margin:15px auto;font-size:18px}
+
+    nav{
+      background:#fff;
+      padding:12px;
+      text-align:center;
+      box-shadow:0 2px 10px rgba(0,0,0,.08)
+    }
+    nav a{
+      margin:0 14px;
+      text-decoration:none;
+      color:#0d6efd;
+      font-weight:600
+    }
+
+    section{
+      max-width:1100px;
+      margin:auto;
+      padding:50px 20px
+    }
+    h2{color:#0d6efd}
+
+    .card{
+      background:#fff;
+      padding:25px;
+      border-radius:12px;
+      box-shadow:0 6px 22px rgba(0,0,0,.08);
+      margin-bottom:30px
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:20px
+    }
+    .box{
+      background:#eaf4ff;
+      padding:20px;
+      border-radius:10px;
+      text-align:center;
+      font-weight:600
+    }
+
+    footer{
+      background:#0d6efd;
+      color:#fff;
+      text-align:center;
+      padding:22px
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SOS-LINK</h1>
+  <p>Offline Emergency Communication System using LoRa Technology</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#features">Features</a>
+  <a href="#components">Components</a>
+  <a href="#applications">Applications</a>
+  <a href="#developer">Developer</a>
+</nav>
+
+<section id="about">
+  <div class="card">
+    <h2>About the Project</h2>
+    <p>
+      SOS-LINK is a portable offline emergency communication device designed to
+      transmit SOS alerts without relying on mobile networks or the internet.
+      Using LoRa technology, it ensures long-range, low-power communication even
+      during disasters or in remote locations.
+    </p>
+  </div>
+</section>
+
+<section id="features">
+  <h2>Key Features</h2>
+  <div class="grid">
+    <div class="box">Offline Communication</div>
+    <div class="box">Long Range using LoRa</div>
+    <div class="box">One-Touch SOS Alert</div>
+    <div class="box">Low Power Consumption</div>
+    <div class="box">Portable Design</div>
+    <div class="box">Optional GPS Tracking</div>
+  </div>
+</section>
+
+<section id="components">
+  <div class="card">
+    <h2>Major Components</h2>
+    <ul>
+      <li>ESP32 Microcontroller</li>
+      <li>LoRa Module (SX1276 / SX1278)</li>
+      <li>SOS Push Button</li>
+      <li>Buzzer & LED Indicators</li>
+      <li>OLED Display (Optional)</li>
+      <li>GPS Module (Optional)</li>
+      <li>Li-ion Battery with TP4056 Charger</li>
+    </ul>
+  </div>
+</section>
+
+<section id="applications">
+  <div class="card">
+    <h2>Applications</h2>
+    <ul>
+      <li>Personal Safety Devices</li>
+      <li>Disaster Management Systems</li>
+      <li>Remote Area Communication</li>
+      <li>Campus & Industrial Emergency Alerts</li>
+    </ul>
+  </div>
+</section>
+
+<section id="developer">
+  <div class="card">
+    <h2>Developer Details</h2>
+    <p><strong>Name:</strong> Sheik Abdullah</p>
+    <p><strong>Department:</strong> Electronics and Communication Engineering</p>
+    <p><strong>Year:</strong> 2nd Year</p>
+    <p><strong>Institution:</strong> Dhaanish ITech</p>
+    <p><strong>Project Type:</strong> Mini Project</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 SOS-LINK | Offline Emergency Communication System</p>
+</footer>
+
+</body>
+</html>
